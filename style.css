@@ -1,0 +1,172 @@
+h1
+{    
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: left;  
+    border: 5px solid black;
+    padding: 2px;
+    color: black;
+}
+*{
+    background-color:#FFFFFF;
+}
+.mainpageh2
+{
+text-align: center;
+border: 2px solid darkblue;
+background-color: #fefbd8;
+padding: 2px;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+.left
+{
+    text-align: left;
+}
+.right
+{
+    text-align: right;
+}
+.center
+{
+    text-align: center;
+}
+.pagesh2
+{
+    text-align: center;
+    background-color: beige;
+}
+
+p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 10pt;
+}
+h3{
+    text-align: center;
+    text-decoration: underline;
+}
+
+.homebutton
+{
+    background-color : #CBF3F0;
+    color: black;
+    text-decoration: none;
+}
+
+.banner-container {
+   /* Replace with your image path */
+  background-size: cover; /* Scales the image to cover the entire container */
+  background-position: center; /* Centers the image within the container */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  height: 200px; /* Set a height for your banner */
+  /* Add other styling for content positioning, padding, etc. */
+  display: flex; /* Example for centering content */
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.banner-contact {
+  background-color: #2EC4B6; /* Replace with your image path */
+  background-size: cover; /* Scales the image to cover the entire container */
+  background-position: center; /* Centers the image within the container */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  margin-bottom: 0cm;
+  height: 100px; /* Set a height for your banner */
+  /* Add other styling for content positioning, padding, etc. */
+  display: flex; /* Example for centering content */
+  justify-content: center;
+  align-items: center;
+  color: white;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+}
+.parent-containercontact {
+        display: flex;
+        color: black;
+        border-radius: 15px;
+        box-decoration-break: clone; 
+        padding: 5px 10px;
+        column-gap: 35px;
+        justify-content: center;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+.parent-container{
+        display: flex;
+        color: black;
+        border-radius: 15px;
+        box-decoration-break: clone;
+        padding: 5px 10px;
+        column-gap: 74px;
+        justify-content: center;
+        
+
+       
+    }
+.image {
+    width:100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.image img{
+
+    height: 100px;
+    width: 100px;
+    border: solid black;
+    border-radius: 50%;
+}
+.centerp{
+    margin-left: 30%;
+    margin-right: 30%;
+}
+.buttonhome{
+    background-color: #CBF3F0;;
+    border-radius: 10px;
+    color: black;
+    transition: all 0.3s;
+    justify-content: center;
+    display: flex;
+    
+
+
+}
+.buttonhome:hover{
+    background-color: #91f1ea;
+    transform: scale(1.15);
+}
+.btn {
+    background-color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    color: black;
+    border-radius: 15px;
+    transition: all 0.3s;
+}
+
+.btn:hover{
+    font-size: 16px;
+    font-weight: bolder;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.projectback {
+background-repeat: no-repeat; /* Prevents the image from repeating */
+  height: 200px; /* Set a height for your banner */
+  /* Add other styling for content positioning, padding, etc. */
+  display: flex; /* Example for centering content */
+  justify-content: center;
+  align-items: center;
+  color: white;
+  
+
+}
+
